@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center_horizontal">
+
+    <!-- Задание 2: TextViews -->
+    <TextView
+        android:id="@+id/tv_my_info"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Иванов Иван ПИ-101"
+        android:textSize="18sp"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:id="@+id/tv_poem_ru"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/poem_ru"
+        android:layout_marginBottom="16dp"
+        android:gravity="center" />
+
+    <TextView
+        android:id="@+id/tv_poem_en"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/poem_en"
+        android:layout_marginBottom="24dp"
+        android:gravity="center" />
+
+    <!-- Задание 3: EditText, ImageView, Button -->
+    <EditText
+        android:id="@+id/et_my_info"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/my_info"
+        android:layout_marginBottom="16dp" />
+
+    <ImageView
+        android:id="@+id/iv_app_logo"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:src="@mipmap/ic_launcher"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/btn_ok"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/btn_ok" />
+
+</LinearLayout>

@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Lab1-3</string>
+    <string name="my_info">Иванов Иван ПИ-101</string>
+    <string name="poem_ru">Если б мишки были пчелами,\nТо они бы нипочём\nНикогда и не подумали\nТак высоко строить дом!</string>
+    <string name="poem_en">If the bears were bees,\nThey would never ever think\nHow to build a house so high,\nReaching for the summer sky!</string>
+    <string name="btn_ok">ОК</string>
+</resources>
